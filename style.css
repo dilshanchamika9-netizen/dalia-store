@@ -111,3 +111,4 @@ footer .in{grid-template-columns:1.7fr repeat(4,1fr)}
 @media(max-width:900px){.infop nav a{flex:none}}
 @media(max-width:700px){.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;overflow:visible}.caps a{font-size:14px}.caps b{font-size:15px}.caps a:first-child,.caps a:last-child{display:none}.trio a:not(:first-child) .tl2{display:none}}
 .occ a>span{flex:none}@media(max-width:700px){.ct2{grid-template-columns:minmax(0,1fr)!important;gap:2px 0!important}.ct2 dd{margin-bottom:14px}.trio a{overflow:hidden}:lang(ta) .trio a:not(:first-child) h2{font-size:22px}}
+.shotb{display:none}.shot{-webkit-mask:linear-gradient(#0000,#000 3%,#000 97%,#0000),linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}
